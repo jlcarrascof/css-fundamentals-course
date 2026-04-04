@@ -1,0 +1,11 @@
+:root {
+    --color: purple;
+}
+
+h1 {
+    color: var(--color);
+}
+
+p {
+    color: var(--color);
+}
