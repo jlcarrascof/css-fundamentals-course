@@ -36,4 +36,4 @@ Special thanks to the **EDteam** community and **Álvaro Felipe** for this amazi
 Check out their platform for more professional courses: [ed.team](https://ed.team)
 
 ---
-*Created with ❤️ during my backup review in 2026.*
+*Created during my backup review in 2026.*
